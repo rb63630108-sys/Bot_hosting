@@ -41,13 +41,13 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = os.environ.get('BOT_TOKEN')
+TOKEN = os.environ.get('BOT_TOKEN', '9171586788:AAHU1Kv7b3fHNCvYag3IM_XsgWp0C_yQxOE')
 if not TOKEN:
     raise SystemExit('BOT_TOKEN environment variable is not set')
 OWNER_ID = 7969092612 # ADD YOUR USER ID 
 ADMIN_ID = 8712477774 # DON'T REPLACE IF REPLACE THEN BOT NOT WORKING 
-YOUR_USERNAME = '@rbxrajababu786' # ADD YOUR USERNAME 
-UPDATE_CHANNEL = 'https://t.me/rbxrajachainal786' # ADD YOUR YOU CHANNEL USERNAME 
+YOUR_USERNAME = '@allbotchainal111' # ADD YOUR USERNAME 
+UPDATE_CHANNEL = 'https://t.me/allbotchainal111' # ADD YOUR YOU CHANNEL USERNAME 
 
 # Folder setup
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
