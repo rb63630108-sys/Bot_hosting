@@ -41,7 +41,9 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = '9171586788:AAEAZ8rqxpOmhUR4JI6Q_i5MZpuFDWh5QTU'
+TOKEN = os.environ.get('BOT_TOKEN')
+if not TOKEN:
+    raise SystemExit('BOT_TOKEN environment variable is not set')
 OWNER_ID = 7969092612 # ADD YOUR USER ID 
 ADMIN_ID = 8712477774 # DON'T REPLACE IF REPLACE THEN BOT NOT WORKING 
 YOUR_USERNAME = '@rbxrajababu786' # ADD YOUR USERNAME 
